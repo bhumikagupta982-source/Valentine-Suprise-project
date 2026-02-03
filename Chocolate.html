@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chocolate Day 🍫</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Playfair Display', serif;
+  color:#2b2b2b;
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      rgba(92, 45, 20, 0.75),
+      rgba(255, 182, 193, 0.65)
+    ),
+    url("https://img.freepik.com/free-photo/dark-chocolate-background_23-2148161266.jpg");
+  background-size:cover;
+  background-position:center;
+}
+
+/* Floating chocolates container */
+.chocolates{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:1;
+}
+
+.choco{
+  position:absolute;
+  font-size:22px;
+  opacity:0.8;
+  animation: rise 14s linear infinite;
+}
+
+@keyframes rise{
+  0%{transform:translateY(120vh); opacity:0;}
+  20%{opacity:0.9;}
+  100%{transform:translateY(-20vh); opacity:0;}
+}
+
+/* Card */
+.card{
+  position:relative;
+  z-index:2;
+  background:rgba(255,255,255,0.82);
+  backdrop-filter:blur(18px);
+  padding:30px 36px;
+  border-radius:32px;
+  max-width:420px;
+  text-align:center;
+
+  box-shadow:
+    0 20px 45px rgba(92,45,20,0.45),
+    inset 0 0 25px rgba(255,255,255,0.4);
+}
+
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:48px;
+  color:#6f1d1b;
+  margin-bottom:10px;
+}
+
+img{
+  width:210px;
+  margin:10px 0 14px;
+  border-radius:20px;
+  filter:drop-shadow(0 0 14px rgba(111,29,27,0.4));
+}
+
+p{
+  font-size:15px;
+  line-height:1.8;
+  color:#4a2c2a;
+  margin-bottom:22px;
+}
+
+/* Button */
+button{
+  padding:12px 38px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#6f1d1b,#bb3e03);
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+  box-shadow:0 0 18px rgba(111,29,27,0.6);
+  transition:all 0.35s ease;
+}
+
+button:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 28px rgba(187,62,3,0.9);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Chocolate Day 🍫</h1>
+
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjR6ZnllYjc5azJ0ejhwdjV3amhwemRvMjh6NnVtYnlucDljZ2JwcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mFVSpheDwTeOLIKpd0/giphy.gif" alt="chocolate">
+
+  <p>
+    Life is like a box of chocolates,<br>
+    and I’m so glad I found the sweetest one with you.  
+    <br><br>
+    <b>Happy Chocolate Day, my love 🍫❤️</b>
+  </p>
+
+  <a href="plan.html">
+    <button>Back to Our Plan 💖</button>
+  </a>
+</div>
+
+</body>
+</html>

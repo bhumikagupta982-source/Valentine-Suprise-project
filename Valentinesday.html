@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine’s Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  width:100vw;
+  height:100vh;
+  overflow:hidden;
+  background:radial-gradient(circle at center, #2b0008, #000000 70%);
+  font-family:'Poppins',sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#ffffff;
+  text-align:center;
+}
+
+/* big heart */
+#heart{
+  font-size:clamp(110px, 18vw, 150px);
+  cursor:pointer;
+  animation:beat 1.2s infinite;
+  z-index:5;
+  filter:drop-shadow(0 0 25px rgba(255,0,70,0.8));
+}
+
+@keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.18);}
+}
+
+/* heart blast  */
+.piece{
+  position:absolute;
+  font-size:22px;
+  pointer-events:none;
+  animation:blast 1.4s cubic-bezier(.17,.67,.32,1.3) forwards;
+}
+
+@keyframes blast{
+  to{
+    transform:
+      translate(var(--x), var(--y))
+      rotate(var(--r))
+      scale(0.15);
+    opacity:0;
+  }
+}
+
+/*content*/
+#content{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  padding:clamp(16px, 3vw, 30px);
+  transition:opacity 1.4s ease;
+}
+
+#content.show{
+  opacity:1;
+}
+
+/* Message wala text*/
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:clamp(36px, 6vw, 56px);
+  color:#ff2f5e;
+  margin-bottom:clamp(10px, 2vw, 18px);
+}
+
+p{
+  max-width:900px;
+  font-size:clamp(13px, 2.4vw, 16px);
+  line-height:1.9;
+  color:#f5f5f5;
+  margin-bottom:clamp(12px, 2vw, 20px);
+}
+
+/* gifs wali image ka liye */
+img{
+  width:clamp(160px, 25vw, 230px);
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(255,47,94,0.5);
+}
+</style>
+</head>
+
+<body>
+<!-- heart li hu big heart ka liya  -->
+<div id="heart">❤️</div>
+
+<div id="content">
+  <h1>Happy Valentine’s Day</h1>
+
+  <p>
+    Main zyada bolti nahi hoon apne emotions ke baare mein…  
+    par sach ye hai ki tum meri life ka wo hissa ho  
+    jahan main bina pretend kiye, bas <i>main</i> reh sakti hoon.  
+    <br>
+    Tumhare saath sab kuch thoda slow ho jaata hai —  
+    dil shaant, dimaag halka,  
+    aur zindagi thodi zyada bearable lagne lagti hai.  
+    <br>
+    Mujhe perfect moments nahi chahiye,  
+    mujhe bas tum chahiye —  
+    har mood mein, har silence mein,  
+    bina kisi condition ke.  
+    <br>
+    Aaj Valentine’s Day hai…  
+    aur agar dil se poochho,  
+    toh main har din tumhe hi choose karti hoon. ❤️
+  </p>
+
+  <img src="https://media.tenor.com/hYdr42jKPtoAAAAi/kiss.gif" alt="love">
+</div>
+
+<script>
+const heart = document.getElementById("heart");
+const content = document.getElementById("content");
+
+heart.onclick = () => {
+  const rect = heart.getBoundingClientRect();
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+
+  // HEART BLAST ho raha hai
+  for(let i = 0; i < 180; i++){
+    const p = document.createElement("div");
+    p.className = "piece";
+    p.innerHTML = "❤️";
+    p.style.left = cx + "px";
+    p.style.top = cy + "px";
+    p.style.setProperty("--x", (Math.random() * window.innerWidth - window.innerWidth / 2) + "px");
+    p.style.setProperty("--y", (Math.random() * window.innerHeight - window.innerHeight / 2) + "px");
+    p.style.setProperty("--r", (Math.random() * 720 - 360) + "deg");
+    document.body.appendChild(p);
+    setTimeout(() => p.remove(), 1400);
+  }
+
+  heart.style.transition = "0.4s";
+  heart.style.transform = "scale(3)";
+  heart.style.opacity = "0";
+
+  setTimeout(() => {
+    heart.style.display = "none";
+    content.classList.add("show");
+  }, 450);
+};
+</script>
+
+</body>
+</html>

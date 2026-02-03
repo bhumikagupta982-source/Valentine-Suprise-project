@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Propose Day</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Playfair Display', serif;
+  color:#2b2b2b;
+  overflow:hidden;
+
+  background:
+    linear-gradient(rgba(255,255,255,0.85), rgba(255,235,238,0.85)),
+    url("https://img.freepik.com/free-photo/silhouettes-lovely-young-couple-standing-rooftop-night_8353-7135.jpg?t=st=1770039446~exp=1770043046~hmac=da1cf5cbc7687c5b097bbb3ca6faf8e4d6ce632ae2dc320d36d92ddb4a876b83");
+  background-size:cover;
+  background-position:center;
+}
+
+.proses{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:1;
+}
+
+.prose{
+  position:absolute;
+  font-size:24px;
+  opacity:0.7;
+  animation: rise 14s linear infinite;
+}
+
+@keyframes rise{
+  0%{transform:translateY(120vh); opacity:0;}
+  20%{opacity:0.8;}
+  100%{transform:translateY(-20vh); opacity:0;}
+}
+
+/* Card */
+.card{
+  position:relative;
+  z-index:2;
+  background:rgba(255,255,255,0.75);
+  backdrop-filter:blur(18px);
+  padding:28px 34px;
+  border-radius:30px;
+  max-width:400px;
+  text-align:center;
+
+  box-shadow:
+    0 20px 40px rgba(255,0,0,0.25),
+    inset 0 0 20px rgba(255,255,255,0.4);
+}
+
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:46px;
+  color:#c9184a;
+  margin-bottom:8px;
+}
+
+img{
+  width:200px;
+  margin:8px 0 12px;
+  border-radius:18px;
+  filter:drop-shadow(0 0 10px rgba(201,24,74,0.35));
+}
+
+p{
+  font-size:15px;
+  line-height:1.7;
+  color:#444;
+  margin-bottom:18px;
+}
+
+/* Button */
+button{
+  padding:11px 36px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#c9184a,#ff4d6d);
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+  box-shadow:0 0 16px rgba(201,24,74,0.45);
+  transition:0.3s ease;
+}
+
+button:hover{
+  transform:scale(1.08);
+}
+</style>
+</head>
+
+<body>
+<div class="Propos" id="pro"></div>
+
+<div class="card">
+  <h1>Propose Day 💖</h1>
+
+  <img src="https://media.tenor.com/N7GiO8UsfooAAAAi/bubu-dudu-heart.gif" alt="Propos">
+
+  <p>
+    On this special day, I want to express my deepest feelings for you. Will you do me the honor of being my partner for life?
+    "Har Khushi tumse shuru hoti hai aur tum par hi khatam,Zyada lafzon ki zarurat nahi, bas itna kehna hai - I choose you, every day"
+    <br><br>
+    <strong>Will you be my Valentine forever?</strong>
+  </p>
+
+  <a href="plan.html"><button>Back to Our Plan 💖</button></a>
+</div>
+</body>
+</html>

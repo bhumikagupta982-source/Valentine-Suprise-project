@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Teddy Day 🧸</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Playfair Display', serif;
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      rgba(255, 204, 213, 0.75),
+      rgba(245, 235, 220, 0.8)
+    ),
+    url("https://img.freepik.com/free-photo/two-teddy-bears-garden-background_1357-173.jpg?t=st=1770094460~exp=1770098060~hmac=63aa7d61accb88f2163ee45c75e1851eb563edd90548b677d6e8def1d26dc605");
+  background-size:cover;
+  background-position:center;
+}
+
+/* Card */
+.card{
+  background:rgba(255,255,255,0.88);
+  backdrop-filter:blur(18px);
+  padding:32px 38px;
+  border-radius:34px;
+  max-width:420px;
+  text-align:center;
+
+  box-shadow:
+    0 24px 50px rgba(176,92,104,0.35),
+    inset 0 0 26px rgba(255,255,255,0.4);
+}
+
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:48px;
+  color:#b23a48;
+  margin-bottom:12px;
+}
+
+img{
+  width:210px;
+  margin:12px 0 16px;
+  border-radius:22px;
+  filter:drop-shadow(0 0 14px rgba(178,58,72,0.4));
+}
+
+p{
+  font-size:15px;
+  line-height:1.8;
+  color:#5a3a3a;
+  margin-bottom:24px;
+}
+
+/* Button */
+button{
+  padding:12px 40px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#b23a48,#ff8fa3);
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+  box-shadow:0 0 18px rgba(178,58,72,0.6);
+  transition:all 0.35s ease;
+}
+
+button:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 32px rgba(255,143,163,0.9);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Teddy Day 🧸</h1>
+
+  <!-- New Cute Teddy GIF -->
+  <img src="https://media.tenor.com/fk_csBjglDEAAAAi/bubu-dudu-sseeyall.gif" alt="teddy hug">
+
+  <p>
+    Soft, warm, and full of love,<br>
+    this teddy carries all my hugs for you 🧸<br>
+    Whenever you miss me, hold it close,<br>
+    and feel my heart with yours 💗
+  </p>
+
+  <a href="plan.html">
+    <button>Back to Our Plan 💖</button>
+  </a>
+</div>
+
+</body>
+</html>
